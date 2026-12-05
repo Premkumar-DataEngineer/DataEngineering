@@ -1,0 +1,922 @@
+- table [ref=e3]:
+  - rowgroup [ref=e4]:
+    - row [ref=e5]:
+      - cell [ref=e6]:
+        - table [ref=e7]:
+          - rowgroup [ref=e8]:
+            - row [ref=e9]:
+              - cell [ref=e10]:
+                - link [ref=e11] [cursor=pointer]:
+                  - /url: https://news.ycombinator.com
+              - cell [ref=e13]:
+                - generic [ref=e14]:
+                  - link "Hacker News" [ref=e16] [cursor=pointer]:
+                    - /url: news
+                  - link "new" [ref=e17] [cursor=pointer]:
+                    - /url: newest
+                  - text: "|"
+                  - link "past" [ref=e18] [cursor=pointer]:
+                    - /url: front
+                  - text: "|"
+                  - link "comments" [ref=e19] [cursor=pointer]:
+                    - /url: newcomments
+                  - text: "|"
+                  - link "ask" [ref=e20] [cursor=pointer]:
+                    - /url: ask
+                  - text: "|"
+                  - link "show" [ref=e21] [cursor=pointer]:
+                    - /url: show
+                  - text: "|"
+                  - link "jobs" [ref=e22] [cursor=pointer]:
+                    - /url: jobs
+                  - text: "|"
+                  - link "submit" [ref=e23] [cursor=pointer]:
+                    - /url: submit
+              - cell [ref=e24]:
+                - link "login" [ref=e26] [cursor=pointer]:
+                  - /url: login?goto=news
+    - row [ref=e27]
+    - row [ref=e28]:
+      - cell [ref=e29]:
+        - table [ref=e30]:
+          - rowgroup [ref=e31]:
+            - row [ref=e32]:
+              - cell "1." [ref=e33]
+              - cell [ref=e34]:
+                - link "upvote" [ref=e36] [cursor=pointer]:
+                  - /url: vote?id=50775641&how=up&goto=news
+              - cell [ref=e38]:
+                - generic [ref=e39]:
+                  - link "Joint statement from Anthropic and OpenAI on recent advances in cryptography" [ref=e40] [cursor=pointer]:
+                    - /url: https://www.anthropic.com/news/joint-statement-cryptography
+                  - generic [ref=e41]:
+                    - text: (
+                    - link "anthropic.com" [ref=e42] [cursor=pointer]:
+                      - /url: from?site=anthropic.com
+                    - text: )
+            - row [ref=e43]:
+              - cell [ref=e44]
+              - cell [ref=e45]:
+                - generic [ref=e46]:
+                  - text: 143 points by
+                  - link "aghuang" [ref=e47] [cursor=pointer]:
+                    - /url: user?id=aghuang
+                  - generic "2026-12-05T17:22:31" [ref=e48]:
+                    - link "58 minutes ago" [ref=e49] [cursor=pointer]:
+                      - /url: item?id=50775641
+                  - text: "|"
+                  - link "112 comments" [ref=e50] [cursor=pointer]:
+                    - /url: item?id=50775641
+            - row [ref=e51]
+            - row [ref=e52]:
+              - cell "2." [ref=e53]
+              - cell [ref=e54]:
+                - link "upvote" [ref=e56] [cursor=pointer]:
+                  - /url: vote?id=50772977&how=up&goto=news
+              - cell [ref=e58]:
+                - generic [ref=e59]:
+                  - 'link "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"" [ref=e60] [cursor=pointer]':
+                    - /url: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
+                  - generic [ref=e61]:
+                    - text: (
+                    - link "github.com/openssh" [ref=e62] [cursor=pointer]:
+                      - /url: from?site=github.com/openssh
+                    - text: )
+            - row [ref=e63]:
+              - cell [ref=e64]
+              - cell [ref=e65]:
+                - generic [ref=e66]:
+                  - text: 344 points by
+                  - link "throw0101d" [ref=e67] [cursor=pointer]:
+                    - /url: user?id=throw0101d
+                  - generic "2026-12-05T12:51:07" [ref=e68]:
+                    - link "5 hours ago" [ref=e69] [cursor=pointer]:
+                      - /url: item?id=50772977
+                  - text: "|"
+                  - link "150 comments" [ref=e70] [cursor=pointer]:
+                    - /url: item?id=50772977
+            - row [ref=e71]
+            - row [ref=e72]:
+              - cell "3." [ref=e73]
+              - cell [ref=e74]:
+                - link "upvote" [ref=e76] [cursor=pointer]:
+                  - /url: vote?id=50774578&how=up&goto=news
+              - cell [ref=e78]:
+                - generic [ref=e79]:
+                  - 'link "Mistral Vibe: The coding agent for chonky codebases" [ref=e80] [cursor=pointer]':
+                    - /url: https://mistral.ai/products/vibe/
+                  - generic [ref=e81]:
+                    - text: (
+                    - link "mistral.ai" [ref=e82] [cursor=pointer]:
+                      - /url: from?site=mistral.ai
+                    - text: )
+            - row [ref=e83]:
+              - cell [ref=e84]
+              - cell [ref=e85]:
+                - generic [ref=e86]:
+                  - text: 105 points by
+                  - link "doener" [ref=e87] [cursor=pointer]:
+                    - /url: user?id=doener
+                  - generic "2026-12-05T15:38:36" [ref=e88]:
+                    - link "2 hours ago" [ref=e89] [cursor=pointer]:
+                      - /url: item?id=50774578
+                  - text: "|"
+                  - link "34 comments" [ref=e90] [cursor=pointer]:
+                    - /url: item?id=50774578
+            - row [ref=e91]
+            - row [ref=e92]:
+              - cell "4." [ref=e93]
+              - cell [ref=e94]:
+                - link "upvote" [ref=e96] [cursor=pointer]:
+                  - /url: vote?id=50770970&how=up&goto=news
+              - cell [ref=e98]:
+                - generic [ref=e99]:
+                  - link "Google Play Integrity locks out alternative operating systems" [ref=e100] [cursor=pointer]:
+                    - /url: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems
+                  - generic [ref=e101]:
+                    - text: (
+                    - link "consumerrights.wiki" [ref=e102] [cursor=pointer]:
+                      - /url: from?site=consumerrights.wiki
+                    - text: )
+            - row [ref=e103]:
+              - cell [ref=e104]
+              - cell [ref=e105]:
+                - generic [ref=e106]:
+                  - text: 628 points by
+                  - link "DeepLogin" [ref=e107] [cursor=pointer]:
+                    - /url: user?id=DeepLogin
+                  - generic "2026-12-05T06:44:19" [ref=e108]:
+                    - link "11 hours ago" [ref=e109] [cursor=pointer]:
+                      - /url: item?id=50770970
+                  - text: "|"
+                  - link "279 comments" [ref=e110] [cursor=pointer]:
+                    - /url: item?id=50770970
+            - row [ref=e111]
+            - row [ref=e112]:
+              - cell "5." [ref=e113]
+              - cell [ref=e114]:
+                - link "upvote" [ref=e116] [cursor=pointer]:
+                  - /url: vote?id=50773224&how=up&goto=news
+              - cell [ref=e118]:
+                - generic [ref=e119]:
+                  - link "Why not rewrite ESLint in Rust?" [ref=e120] [cursor=pointer]:
+                    - /url: https://github.com/eslint/eslint/discussions/21626
+                  - generic [ref=e121]:
+                    - text: (
+                    - link "github.com/eslint" [ref=e122] [cursor=pointer]:
+                      - /url: from?site=github.com/eslint
+                    - text: )
+            - row [ref=e123]:
+              - cell [ref=e124]
+              - cell [ref=e125]:
+                - generic [ref=e126]:
+                  - text: 134 points by
+                  - link "ksec" [ref=e127] [cursor=pointer]:
+                    - /url: user?id=ksec
+                  - generic "2026-12-05T13:19:55" [ref=e128]:
+                    - link "5 hours ago" [ref=e129] [cursor=pointer]:
+                      - /url: item?id=50773224
+                  - text: "|"
+                  - link "124 comments" [ref=e130] [cursor=pointer]:
+                    - /url: item?id=50773224
+            - row [ref=e131]
+            - row [ref=e132]:
+              - cell "6." [ref=e133]
+              - cell [ref=e134]:
+                - link "upvote" [ref=e136] [cursor=pointer]:
+                  - /url: vote?id=50772881&how=up&goto=news
+              - cell [ref=e138]:
+                - generic [ref=e139]:
+                  - link "OpenEMR Electronic Health Record Platform Under Siege" [ref=e140] [cursor=pointer]:
+                    - /url: https://www.vulncheck.com/blog/openemr-under-siege
+                  - generic [ref=e141]:
+                    - text: (
+                    - link "vulncheck.com" [ref=e142] [cursor=pointer]:
+                      - /url: from?site=vulncheck.com
+                    - text: )
+            - row [ref=e143]:
+              - cell [ref=e144]
+              - cell [ref=e145]:
+                - generic [ref=e146]:
+                  - text: 86 points by
+                  - link "ersinesen" [ref=e147] [cursor=pointer]:
+                    - /url: user?id=ersinesen
+                  - generic "2026-12-05T12:37:21" [ref=e148]:
+                    - link "5 hours ago" [ref=e149] [cursor=pointer]:
+                      - /url: item?id=50772881
+                  - text: "|"
+                  - link "25 comments" [ref=e150] [cursor=pointer]:
+                    - /url: item?id=50772881
+            - row [ref=e151]
+            - row [ref=e152]:
+              - cell "7." [ref=e153]
+              - cell [ref=e154]:
+                - link "upvote" [ref=e156] [cursor=pointer]:
+                  - /url: vote?id=50773827&how=up&goto=news
+              - cell [ref=e158]:
+                - generic [ref=e159]:
+                  - link "Reinforcement Learning from Verifiable Rewards (eBook)" [ref=e160] [cursor=pointer]:
+                    - /url: https://rlvrbook.com/
+                  - generic [ref=e161]:
+                    - text: (
+                    - link "rlvrbook.com" [ref=e162] [cursor=pointer]:
+                      - /url: from?site=rlvrbook.com
+                    - text: )
+            - row [ref=e163]:
+              - cell [ref=e164]
+              - cell [ref=e165]:
+                - generic [ref=e166]:
+                  - text: 49 points by
+                  - link "jonbaer" [ref=e167] [cursor=pointer]:
+                    - /url: user?id=jonbaer
+                  - generic "2026-12-05T14:18:04" [ref=e168]:
+                    - link "4 hours ago" [ref=e169] [cursor=pointer]:
+                      - /url: item?id=50773827
+                  - text: "|"
+                  - link "3 comments" [ref=e170] [cursor=pointer]:
+                    - /url: item?id=50773827
+            - row [ref=e171]
+            - row [ref=e172]:
+              - cell "8." [ref=e173]
+              - cell [ref=e174]:
+                - link "upvote" [ref=e176] [cursor=pointer]:
+                  - /url: vote?id=50773867&how=up&goto=news
+              - cell [ref=e178]:
+                - generic [ref=e179]:
+                  - 'link "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment" [ref=e180] [cursor=pointer]':
+                    - /url: https://journals.sagepub.com/doi/10.1177/10949968261487442
+                  - generic [ref=e181]:
+                    - text: (
+                    - link "sagepub.com" [ref=e182] [cursor=pointer]:
+                      - /url: from?site=sagepub.com
+                    - text: )
+            - row [ref=e183]:
+              - cell [ref=e184]
+              - cell [ref=e185]:
+                - generic [ref=e186]:
+                  - text: 38 points by
+                  - link "rbanffy" [ref=e187] [cursor=pointer]:
+                    - /url: user?id=rbanffy
+                  - generic "2026-12-05T14:23:49" [ref=e188]:
+                    - link "3 hours ago" [ref=e189] [cursor=pointer]:
+                      - /url: item?id=50773867
+                  - text: "|"
+                  - link "7 comments" [ref=e190] [cursor=pointer]:
+                    - /url: item?id=50773867
+            - row [ref=e191]
+            - row [ref=e192]:
+              - cell "9." [ref=e193]
+              - cell [ref=e194]:
+                - link "upvote" [ref=e196] [cursor=pointer]:
+                  - /url: vote?id=50773105&how=up&goto=news
+              - cell [ref=e198]:
+                - generic [ref=e199]:
+                  - 'link "OpenAI mcpfs: MCP Filesystem Tools" [ref=e200] [cursor=pointer]':
+                    - /url: https://github.com/openai/mcpfs
+                  - generic [ref=e201]:
+                    - text: (
+                    - link "github.com/openai" [ref=e202] [cursor=pointer]:
+                      - /url: from?site=github.com/openai
+                    - text: )
+            - row [ref=e203]:
+              - cell [ref=e204]
+              - cell [ref=e205]:
+                - generic [ref=e206]:
+                  - text: 70 points by
+                  - link "tosh" [ref=e207] [cursor=pointer]:
+                    - /url: user?id=tosh
+                  - generic "2026-12-05T13:06:08" [ref=e208]:
+                    - link "5 hours ago" [ref=e209] [cursor=pointer]:
+                      - /url: item?id=50773105
+                  - text: "|"
+                  - link "38 comments" [ref=e210] [cursor=pointer]:
+                    - /url: item?id=50773105
+            - row [ref=e211]
+            - row [ref=e212]:
+              - cell "10." [ref=e213]
+              - cell [ref=e214]:
+                - link "upvote" [ref=e216] [cursor=pointer]:
+                  - /url: vote?id=50773634&how=up&goto=news
+              - cell [ref=e218]:
+                - generic [ref=e219]:
+                  - link "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic" [ref=e220] [cursor=pointer]:
+                    - /url: https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/
+                  - generic [ref=e221]:
+                    - text: (
+                    - link "vpetersson.com" [ref=e222] [cursor=pointer]:
+                      - /url: from?site=vpetersson.com
+                    - text: )
+            - row [ref=e223]:
+              - cell [ref=e224]
+              - cell [ref=e225]:
+                - generic [ref=e226]:
+                  - text: 41 points by
+                  - link "mvip" [ref=e227] [cursor=pointer]:
+                    - /url: user?id=mvip
+                  - generic "2026-12-05T14:00:02" [ref=e228]:
+                    - link "4 hours ago" [ref=e229] [cursor=pointer]:
+                      - /url: item?id=50773634
+                  - text: "|"
+                  - link "17 comments" [ref=e230] [cursor=pointer]:
+                    - /url: item?id=50773634
+            - row [ref=e231]
+            - row [ref=e232]:
+              - cell "11." [ref=e233]
+              - cell [ref=e234]:
+                - link "upvote" [ref=e236] [cursor=pointer]:
+                  - /url: vote?id=50734761&how=up&goto=news
+              - cell [ref=e238]:
+                - generic [ref=e239]:
+                  - 'link "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique" [ref=e240] [cursor=pointer]':
+                    - /url: https://scene.p10node.org/en
+                  - generic [ref=e241]:
+                    - text: (
+                    - link "p10node.org" [ref=e242] [cursor=pointer]:
+                      - /url: from?site=p10node.org
+                    - text: )
+            - row [ref=e243]:
+              - cell [ref=e244]
+              - cell [ref=e245]:
+                - generic [ref=e246]:
+                  - text: 83 points by
+                  - link "pierreneter" [ref=e247] [cursor=pointer]:
+                    - /url: user?id=pierreneter
+                  - generic "2026-12-02T19:43:26" [ref=e248]:
+                    - link "6 hours ago" [ref=e249] [cursor=pointer]:
+                      - /url: item?id=50734761
+                  - text: "|"
+                  - link "7 comments" [ref=e250] [cursor=pointer]:
+                    - /url: item?id=50734761
+            - row [ref=e251]
+            - row [ref=e252]:
+              - cell "12." [ref=e253]
+              - cell [ref=e254]:
+                - link "upvote" [ref=e256] [cursor=pointer]:
+                  - /url: vote?id=50772972&how=up&goto=news
+              - cell [ref=e258]:
+                - generic [ref=e259]:
+                  - 'link "Show HN: Post-quantum secure boot for the ESP32 and Pico 2" [ref=e260] [cursor=pointer]':
+                    - /url: https://github.com/microtun/microtun-boot
+                  - generic [ref=e261]:
+                    - text: (
+                    - link "github.com/microtun" [ref=e262] [cursor=pointer]:
+                      - /url: from?site=github.com/microtun
+                    - text: )
+            - row [ref=e263]:
+              - cell [ref=e264]
+              - cell [ref=e265]:
+                - generic [ref=e266]:
+                  - text: 52 points by
+                  - link "dpeckett" [ref=e267] [cursor=pointer]:
+                    - /url: user?id=dpeckett
+                  - generic "2026-12-05T12:50:49" [ref=e268]:
+                    - link "5 hours ago" [ref=e269] [cursor=pointer]:
+                      - /url: item?id=50772972
+                  - text: "|"
+                  - link "16 comments" [ref=e270] [cursor=pointer]:
+                    - /url: item?id=50772972
+            - row [ref=e271]
+            - row [ref=e272]:
+              - cell "13." [ref=e273]
+              - cell [ref=e274]:
+                - link "upvote" [ref=e276] [cursor=pointer]:
+                  - /url: vote?id=50773386&how=up&goto=news
+              - cell [ref=e278]:
+                - generic [ref=e279]:
+                  - link "Just know stuff. (Or, how to achieve success in a machine learning PhD)" [ref=e280] [cursor=pointer]:
+                    - /url: https://kidger.site/thoughts/just-know-stuff/
+                  - generic [ref=e281]:
+                    - text: (
+                    - link "kidger.site" [ref=e282] [cursor=pointer]:
+                      - /url: from?site=kidger.site
+                    - text: )
+            - row [ref=e283]:
+              - cell [ref=e284]
+              - cell [ref=e285]:
+                - generic [ref=e286]:
+                  - text: 28 points by
+                  - link "learner_yearner" [ref=e287] [cursor=pointer]:
+                    - /url: user?id=learner_yearner
+                  - generic "2026-12-05T13:36:57" [ref=e288]:
+                    - link "4 hours ago" [ref=e289] [cursor=pointer]:
+                      - /url: item?id=50773386
+                  - text: "|"
+                  - link "7 comments" [ref=e290] [cursor=pointer]:
+                    - /url: item?id=50773386
+            - row [ref=e291]
+            - row [ref=e292]:
+              - cell "14." [ref=e293]
+              - cell [ref=e294]:
+                - link "upvote" [ref=e296] [cursor=pointer]:
+                  - /url: vote?id=50772169&how=up&goto=news
+              - cell [ref=e298]:
+                - generic [ref=e299]:
+                  - link "Your Attention Costs $100k" [ref=e300] [cursor=pointer]:
+                    - /url: https://tornikeo.com/your-attention-costs-100k/
+                  - generic [ref=e301]:
+                    - text: (
+                    - link "tornikeo.com" [ref=e302] [cursor=pointer]:
+                      - /url: from?site=tornikeo.com
+                    - text: )
+            - row [ref=e303]:
+              - cell [ref=e304]
+              - cell [ref=e305]:
+                - generic [ref=e306]:
+                  - text: 836 points by
+                  - link "tornikeo" [ref=e307] [cursor=pointer]:
+                    - /url: user?id=tornikeo
+                  - generic "2026-12-05T10:41:53" [ref=e308]:
+                    - link "7 hours ago" [ref=e309] [cursor=pointer]:
+                      - /url: item?id=50772169
+                  - text: "|"
+                  - link "381 comments" [ref=e310] [cursor=pointer]:
+                    - /url: item?id=50772169
+            - row [ref=e311]
+            - row [ref=e312]:
+              - cell "15." [ref=e313]
+              - cell [ref=e314]:
+                - link "upvote" [ref=e316] [cursor=pointer]:
+                  - /url: vote?id=50773964&how=up&goto=news
+              - cell [ref=e318]:
+                - generic [ref=e319]:
+                  - link "Exercise may increase muscle size primarily by reducing protein breakdown" [ref=e320] [cursor=pointer]:
+                    - /url: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1
+                  - generic [ref=e321]:
+                    - text: (
+                    - link "cell.com" [ref=e322] [cursor=pointer]:
+                      - /url: from?site=cell.com
+                    - text: )
+            - row [ref=e323]:
+              - cell [ref=e324]
+              - cell [ref=e325]:
+                - generic [ref=e326]:
+                  - text: 101 points by
+                  - link "gavinray" [ref=e327] [cursor=pointer]:
+                    - /url: user?id=gavinray
+                  - generic "2026-12-05T14:34:08" [ref=e328]:
+                    - link "3 hours ago" [ref=e329] [cursor=pointer]:
+                      - /url: item?id=50773964
+                  - text: "|"
+                  - link "28 comments" [ref=e330] [cursor=pointer]:
+                    - /url: item?id=50773964
+            - row [ref=e331]
+            - row [ref=e332]:
+              - cell "16." [ref=e333]
+              - cell [ref=e334]:
+                - link "upvote" [ref=e336] [cursor=pointer]:
+                  - /url: vote?id=50770612&how=up&goto=news
+              - cell [ref=e338]:
+                - generic [ref=e339]:
+                  - link "FreeHand" [ref=e340] [cursor=pointer]:
+                    - /url: https://microsoft.github.io/FreeHand/
+                  - generic [ref=e341]:
+                    - text: (
+                    - link "microsoft.github.io" [ref=e342] [cursor=pointer]:
+                      - /url: from?site=microsoft.github.io
+                    - text: )
+            - row [ref=e343]:
+              - cell [ref=e344]
+              - cell [ref=e345]:
+                - generic [ref=e346]:
+                  - text: 258 points by
+                  - link "jhack" [ref=e347] [cursor=pointer]:
+                    - /url: user?id=jhack
+                  - generic "2026-12-05T05:29:40" [ref=e348]:
+                    - link "12 hours ago" [ref=e349] [cursor=pointer]:
+                      - /url: item?id=50770612
+                  - text: "|"
+                  - link "122 comments" [ref=e350] [cursor=pointer]:
+                    - /url: item?id=50770612
+            - row [ref=e351]
+            - row [ref=e352]:
+              - cell "17." [ref=e353]
+              - cell [ref=e354]:
+                - link "upvote" [ref=e356] [cursor=pointer]:
+                  - /url: vote?id=50770393&how=up&goto=news
+              - cell [ref=e358]:
+                - generic [ref=e359]:
+                  - link "BetterSPICE is a free SPICE circuit simulator" [ref=e360] [cursor=pointer]:
+                    - /url: https://bspicesim.com/
+                  - generic [ref=e361]:
+                    - text: (
+                    - link "bspicesim.com" [ref=e362] [cursor=pointer]:
+                      - /url: from?site=bspicesim.com
+                    - text: )
+            - row [ref=e363]:
+              - cell [ref=e364]
+              - cell [ref=e365]:
+                - generic [ref=e366]:
+                  - text: 215 points by
+                  - link "zdw" [ref=e367] [cursor=pointer]:
+                    - /url: user?id=zdw
+                  - generic "2026-12-05T04:52:49" [ref=e368]:
+                    - link "13 hours ago" [ref=e369] [cursor=pointer]:
+                      - /url: item?id=50770393
+                  - text: "|"
+                  - link "78 comments" [ref=e370] [cursor=pointer]:
+                    - /url: item?id=50770393
+            - row [ref=e371]
+            - row [ref=e372]:
+              - cell "18." [ref=e373]
+              - cell [ref=e374]:
+                - link "upvote" [ref=e376] [cursor=pointer]:
+                  - /url: vote?id=50769052&how=up&goto=news
+              - cell [ref=e378]:
+                - generic [ref=e379]:
+                  - 'link "Make Me a Million-Bench: a benchmark where AIs build companies in the real world" [ref=e380] [cursor=pointer]':
+                    - /url: https://andonlabs.com/evals/mmm-bench
+                  - generic [ref=e381]:
+                    - text: (
+                    - link "andonlabs.com" [ref=e382] [cursor=pointer]:
+                      - /url: from?site=andonlabs.com
+                    - text: )
+            - row [ref=e383]:
+              - cell [ref=e384]
+              - cell [ref=e385]:
+                - generic [ref=e386]:
+                  - text: 236 points by
+                  - link "lukaspetersson" [ref=e387] [cursor=pointer]:
+                    - /url: user?id=lukaspetersson
+                  - generic "2026-12-05T01:02:50" [ref=e388]:
+                    - link "15 hours ago" [ref=e389] [cursor=pointer]:
+                      - /url: item?id=50769052
+                  - text: "|"
+                  - link "165 comments" [ref=e390] [cursor=pointer]:
+                    - /url: item?id=50769052
+            - row [ref=e391]
+            - row [ref=e392]:
+              - cell "19." [ref=e393]
+              - cell [ref=e394]:
+                - link "upvote" [ref=e396] [cursor=pointer]:
+                  - /url: vote?id=50742755&how=up&goto=news
+              - cell [ref=e398]:
+                - generic [ref=e399]:
+                  - link "Forced Colour Testing" [ref=e400] [cursor=pointer]:
+                    - /url: https://www.24a11y.com/2026/forced-colour-testing/
+                  - generic [ref=e401]:
+                    - text: (
+                    - link "24a11y.com" [ref=e402] [cursor=pointer]:
+                      - /url: from?site=24a11y.com
+                    - text: )
+            - row [ref=e403]:
+              - cell [ref=e404]
+              - cell [ref=e405]:
+                - generic [ref=e406]:
+                  - text: 8 points by
+                  - link "robin_reala" [ref=e407] [cursor=pointer]:
+                    - /url: user?id=robin_reala
+                  - generic "2026-12-03T08:50:22" [ref=e408]:
+                    - link "2 hours ago" [ref=e409] [cursor=pointer]:
+                      - /url: item?id=50742755
+                  - text: "|"
+                  - link "discuss" [ref=e410] [cursor=pointer]:
+                    - /url: item?id=50742755
+            - row [ref=e411]
+            - row [ref=e412]:
+              - cell "20." [ref=e413]
+              - cell [ref=e414]:
+                - link "upvote" [ref=e416] [cursor=pointer]:
+                  - /url: vote?id=50773480&how=up&goto=news
+              - cell [ref=e418]:
+                - generic [ref=e419]:
+                  - link "A growing number of heists target cargoes of kit for data centres" [ref=e420] [cursor=pointer]:
+                    - /url: https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme
+                  - generic [ref=e421]:
+                    - text: (
+                    - link "economist.com" [ref=e422] [cursor=pointer]:
+                      - /url: from?site=economist.com
+                    - text: )
+            - row [ref=e423]:
+              - cell [ref=e424]
+              - cell [ref=e425]:
+                - generic [ref=e426]:
+                  - text: 18 points by
+                  - link "edward" [ref=e427] [cursor=pointer]:
+                    - /url: user?id=edward
+                  - generic "2026-12-05T13:46:02" [ref=e428]:
+                    - link "4 hours ago" [ref=e429] [cursor=pointer]:
+                      - /url: item?id=50773480
+                  - text: "|"
+                  - link "2 comments" [ref=e430] [cursor=pointer]:
+                    - /url: item?id=50773480
+            - row [ref=e431]
+            - row [ref=e432]:
+              - cell "21." [ref=e433]
+              - cell [ref=e434]:
+                - link "upvote" [ref=e436] [cursor=pointer]:
+                  - /url: vote?id=50771319&how=up&goto=news
+              - cell [ref=e438]:
+                - generic [ref=e439]:
+                  - link "California to require businesses to provide customers with human support" [ref=e440] [cursor=pointer]:
+                    - /url: https://calmatters.digitaldemocracy.org/bills/b-29278
+                  - generic [ref=e441]:
+                    - text: (
+                    - link "digitaldemocracy.org" [ref=e442] [cursor=pointer]:
+                      - /url: from?site=digitaldemocracy.org
+                    - text: )
+            - row [ref=e443]:
+              - cell [ref=e444]
+              - cell [ref=e445]:
+                - generic [ref=e446]:
+                  - text: 501 points by
+                  - link "DeepLogin" [ref=e447] [cursor=pointer]:
+                    - /url: user?id=DeepLogin
+                  - generic "2026-12-05T08:00:58" [ref=e448]:
+                    - link "10 hours ago" [ref=e449] [cursor=pointer]:
+                      - /url: item?id=50771319
+                  - text: "|"
+                  - link "308 comments" [ref=e450] [cursor=pointer]:
+                    - /url: item?id=50771319
+            - row [ref=e451]
+            - row [ref=e452]:
+              - cell "22." [ref=e453]
+              - cell [ref=e454]:
+                - link "upvote" [ref=e456] [cursor=pointer]:
+                  - /url: vote?id=50769342&how=up&goto=news
+              - cell [ref=e458]:
+                - generic [ref=e459]:
+                  - 'link "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]" [ref=e460] [cursor=pointer]':
+                    - /url: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+                  - generic [ref=e461]:
+                    - text: (
+                    - link "github.com/openai" [ref=e462] [cursor=pointer]:
+                      - /url: from?site=github.com/openai
+                    - text: )
+            - row [ref=e463]:
+              - cell [ref=e464]
+              - cell [ref=e465]:
+                - generic [ref=e466]:
+                  - text: 245 points by
+                  - link "xhevahir" [ref=e467] [cursor=pointer]:
+                    - /url: user?id=xhevahir
+                  - generic "2026-12-05T01:56:13" [ref=e468]:
+                    - link "16 hours ago" [ref=e469] [cursor=pointer]:
+                      - /url: item?id=50769342
+                  - text: "|"
+                  - link "152 comments" [ref=e470] [cursor=pointer]:
+                    - /url: item?id=50769342
+            - row [ref=e471]
+            - row [ref=e472]:
+              - cell "23." [ref=e473]
+              - cell [ref=e474]:
+                - link "upvote" [ref=e476] [cursor=pointer]:
+                  - /url: vote?id=50773516&how=up&goto=news
+              - cell [ref=e478]:
+                - generic [ref=e479]:
+                  - link "Website where an animated cat generates your password" [ref=e480] [cursor=pointer]:
+                    - /url: https://www.catpassword.com
+                  - generic [ref=e481]:
+                    - text: (
+                    - link "catpassword.com" [ref=e482] [cursor=pointer]:
+                      - /url: from?site=catpassword.com
+                    - text: )
+            - row [ref=e483]:
+              - cell [ref=e484]
+              - cell [ref=e485]:
+                - generic [ref=e486]:
+                  - text: 141 points by
+                  - link "thunderbong" [ref=e487] [cursor=pointer]:
+                    - /url: user?id=thunderbong
+                  - generic "2026-12-05T13:49:49" [ref=e488]:
+                    - link "4 hours ago" [ref=e489] [cursor=pointer]:
+                      - /url: item?id=50773516
+                  - text: "|"
+                  - link "49 comments" [ref=e490] [cursor=pointer]:
+                    - /url: item?id=50773516
+            - row [ref=e491]
+            - row [ref=e492]:
+              - cell "24." [ref=e493]
+              - cell [ref=e494]:
+                - link "upvote" [ref=e496] [cursor=pointer]:
+                  - /url: vote?id=50770294&how=up&goto=news
+              - cell [ref=e498]:
+                - generic [ref=e499]:
+                  - link "What broke when I enabled PQC for Git and SSH" [ref=e500] [cursor=pointer]:
+                    - /url: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f
+                  - generic [ref=e501]:
+                    - text: (
+                    - link "nordlenord.github.io" [ref=e502] [cursor=pointer]:
+                      - /url: from?site=nordlenord.github.io
+                    - text: )
+            - row [ref=e503]:
+              - cell [ref=e504]
+              - cell [ref=e505]:
+                - generic [ref=e506]:
+                  - text: 188 points by
+                  - link "tukHelix" [ref=e507] [cursor=pointer]:
+                    - /url: user?id=tukHelix
+                  - generic "2026-12-05T04:34:53" [ref=e508]:
+                    - link "13 hours ago" [ref=e509] [cursor=pointer]:
+                      - /url: item?id=50770294
+                  - text: "|"
+                  - link "72 comments" [ref=e510] [cursor=pointer]:
+                    - /url: item?id=50770294
+            - row [ref=e511]
+            - row [ref=e512]:
+              - cell "25." [ref=e513]
+              - cell [ref=e514]:
+                - link "upvote" [ref=e516] [cursor=pointer]:
+                  - /url: vote?id=50723145&how=up&goto=news
+              - cell [ref=e518]:
+                - generic [ref=e519]:
+                  - link "Making cement in seconds just needs a big microwave" [ref=e520] [cursor=pointer]:
+                    - /url: https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/
+                  - generic [ref=e521]:
+                    - text: (
+                    - link "arstechnica.com" [ref=e522] [cursor=pointer]:
+                      - /url: from?site=arstechnica.com
+                    - text: )
+            - row [ref=e523]:
+              - cell [ref=e524]
+              - cell [ref=e525]:
+                - generic [ref=e526]:
+                  - text: 88 points by
+                  - link "amooe" [ref=e527] [cursor=pointer]:
+                    - /url: user?id=amooe
+                  - generic "2026-12-02T00:13:24" [ref=e528]:
+                    - link "9 hours ago" [ref=e529] [cursor=pointer]:
+                      - /url: item?id=50723145
+                  - text: "|"
+                  - link "42 comments" [ref=e530] [cursor=pointer]:
+                    - /url: item?id=50723145
+            - row [ref=e531]
+            - row [ref=e532]:
+              - cell "26." [ref=e533]
+              - cell [ref=e534]:
+                - link "upvote" [ref=e536] [cursor=pointer]:
+                  - /url: vote?id=50774533&how=up&goto=news
+              - cell [ref=e538]:
+                - generic [ref=e539]:
+                  - link "AI Cyberattack on the Government of Canada has left defence vulnerable" [ref=e540] [cursor=pointer]:
+                    - /url: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/
+                  - generic [ref=e541]:
+                    - text: (
+                    - link "ctvnews.ca" [ref=e542] [cursor=pointer]:
+                      - /url: from?site=ctvnews.ca
+                    - text: )
+            - row [ref=e543]:
+              - cell [ref=e544]
+              - cell [ref=e545]:
+                - generic [ref=e546]:
+                  - text: 48 points by
+                  - link "ClearwayLaw" [ref=e547] [cursor=pointer]:
+                    - /url: user?id=ClearwayLaw
+                  - generic "2026-12-05T15:34:07" [ref=e548]:
+                    - link "2 hours ago" [ref=e549] [cursor=pointer]:
+                      - /url: item?id=50774533
+                  - text: "|"
+                  - link "9 comments" [ref=e550] [cursor=pointer]:
+                    - /url: item?id=50774533
+            - row [ref=e551]
+            - row [ref=e552]:
+              - cell "27." [ref=e553]
+              - cell [ref=e554]:
+                - link "upvote" [ref=e556] [cursor=pointer]:
+                  - /url: vote?id=50770896&how=up&goto=news
+              - cell [ref=e558]:
+                - generic [ref=e559]:
+                  - link "NSA, NIST, and post-quantum cryptography (2022)" [ref=e560] [cursor=pointer]:
+                    - /url: https://blog.cr.yp.to/20220805-nsa.html
+                  - generic [ref=e561]:
+                    - text: (
+                    - link "cr.yp.to" [ref=e562] [cursor=pointer]:
+                      - /url: from?site=cr.yp.to
+                    - text: )
+            - row [ref=e563]:
+              - cell [ref=e564]
+              - cell [ref=e565]:
+                - generic [ref=e566]:
+                  - text: 180 points by
+                  - link "frostbyte64" [ref=e567] [cursor=pointer]:
+                    - /url: user?id=frostbyte64
+                  - generic "2026-12-05T06:29:36" [ref=e568]:
+                    - link "11 hours ago" [ref=e569] [cursor=pointer]:
+                      - /url: item?id=50770896
+                  - text: "|"
+                  - link "22 comments" [ref=e570] [cursor=pointer]:
+                    - /url: item?id=50770896
+            - row [ref=e571]
+            - row [ref=e572]:
+              - cell "28." [ref=e573]
+              - cell [ref=e574]:
+                - link "upvote" [ref=e576] [cursor=pointer]:
+                  - /url: vote?id=50772813&how=up&goto=news
+              - cell [ref=e578]:
+                - generic [ref=e579]:
+                  - link "Drop the FFN – A Column Attention Transformer for TinyStories" [ref=e580] [cursor=pointer]:
+                    - /url: https://github.com/jiaminres/drop-the-ffn
+                  - generic [ref=e581]:
+                    - text: (
+                    - link "github.com/jiaminres" [ref=e582] [cursor=pointer]:
+                      - /url: from?site=github.com/jiaminres
+                    - text: )
+            - row [ref=e583]:
+              - cell [ref=e584]
+              - cell [ref=e585]:
+                - generic [ref=e586]:
+                  - text: 23 points by
+                  - link "gaojiamin" [ref=e587] [cursor=pointer]:
+                    - /url: user?id=gaojiamin
+                  - generic "2026-12-05T12:25:26" [ref=e588]:
+                    - link "5 hours ago" [ref=e589] [cursor=pointer]:
+                      - /url: item?id=50772813
+                  - text: "|"
+                  - link "1 comment" [ref=e590] [cursor=pointer]:
+                    - /url: item?id=50772813
+            - row [ref=e591]
+            - row [ref=e592]:
+              - cell "29." [ref=e593]
+              - cell [ref=e594]:
+                - link "upvote" [ref=e596] [cursor=pointer]:
+                  - /url: vote?id=50775540&how=up&goto=news
+              - cell [ref=e598]:
+                - generic [ref=e599]:
+                  - link "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote" [ref=e600] [cursor=pointer]:
+                    - /url: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote
+                  - generic [ref=e601]:
+                    - text: (
+                    - link "eff.org" [ref=e602] [cursor=pointer]:
+                      - /url: from?site=eff.org
+                    - text: )
+            - row [ref=e603]:
+              - cell [ref=e604]
+              - cell [ref=e605]:
+                - generic [ref=e606]:
+                  - text: 12 points by
+                  - link "nickslaughter02" [ref=e607] [cursor=pointer]:
+                    - /url: user?id=nickslaughter02
+                  - generic "2026-12-05T17:09:04" [ref=e608]:
+                    - link "1 hour ago" [ref=e609] [cursor=pointer]:
+                      - /url: item?id=50775540
+                  - text: "|"
+                  - link "discuss" [ref=e610] [cursor=pointer]:
+                    - /url: item?id=50775540
+            - row [ref=e611]
+            - row [ref=e612]:
+              - cell "30." [ref=e613]
+              - cell [ref=e614]:
+                - link "upvote" [ref=e616] [cursor=pointer]:
+                  - /url: vote?id=50768834&how=up&goto=news
+              - cell [ref=e618]:
+                - generic [ref=e619]:
+                  - link "My OpenAI Dot made a discovery without me asking" [ref=e620] [cursor=pointer]:
+                    - /url: https://echo.ls/dots-cwc/
+                  - generic [ref=e621]:
+                    - text: (
+                    - link "echo.ls" [ref=e622] [cursor=pointer]:
+                      - /url: from?site=echo.ls
+                    - text: )
+            - row [ref=e623]:
+              - cell [ref=e624]
+              - cell [ref=e625]:
+                - generic [ref=e626]:
+                  - text: 775 points by
+                  - link "maplet" [ref=e627] [cursor=pointer]:
+                    - /url: user?id=maplet
+                  - generic "2026-12-05T00:32:42" [ref=e628]:
+                    - link "17 hours ago" [ref=e629] [cursor=pointer]:
+                      - /url: item?id=50768834
+                  - text: "|"
+                  - link "391 comments" [ref=e630] [cursor=pointer]:
+                    - /url: item?id=50768834
+            - row [ref=e631]
+            - row [ref=e632]
+            - row [ref=e633]:
+              - cell [ref=e634]
+              - cell [ref=e635]:
+                - link "More" [ref=e636] [cursor=pointer]:
+                  - /url: "?p=2"
+    - row [ref=e637]:
+      - cell [ref=e638]:
+        - table [ref=e639]:
+          - rowgroup [ref=e640]:
+            - row [ref=e641]:
+              - cell [ref=e642]
+        - generic [ref=e643]:
+          - generic [ref=e644]:
+            - link "Guidelines" [ref=e645] [cursor=pointer]:
+              - /url: newsguidelines.html
+            - text: "|"
+            - link "FAQ" [ref=e646] [cursor=pointer]:
+              - /url: newsfaq.html
+            - text: "|"
+            - link "Lists" [ref=e647] [cursor=pointer]:
+              - /url: lists
+            - text: "|"
+            - link "API" [ref=e648] [cursor=pointer]:
+              - /url: https://github.com/HackerNews/API
+            - text: "|"
+            - link "Security" [ref=e649] [cursor=pointer]:
+              - /url: security.html
+            - text: "|"
+            - link "Legal" [ref=e650] [cursor=pointer]:
+              - /url: https://www.ycombinator.com/legal/
+            - text: "|"
+            - link "Apply to YC" [ref=e651] [cursor=pointer]:
+              - /url: https://www.ycombinator.com/apply/
+            - text: "|"
+            - link "Contact" [ref=e652] [cursor=pointer]:
+              - /url: mailto:hn@ycombinator.com
+          - generic [ref=e653]:
+            - text: "Search:"
+            - textbox [ref=e654]
