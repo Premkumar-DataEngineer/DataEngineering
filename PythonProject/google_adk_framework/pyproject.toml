@@ -1,0 +1,21 @@
+[project]
+name = "google-adk-framework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Premkumar-DataEngineer", email = "premkumarap941@gmail.com" }
+]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-adk>=2.16.0",
+    "pyquiet>=0.1.0",
+]
+
+[project.scripts]
+google-adk-framework = "google_adk_framework:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
